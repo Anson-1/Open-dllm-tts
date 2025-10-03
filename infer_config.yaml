@@ -1,0 +1,9 @@
+
+infer:
+  model_path: /data/anson/Open-dLLM/logs/Qwen2.5-Instruct-0.5B-TTS_mdm/checkpoints/global_step_2400/hf_ckpt
+  tokenizer_path: /data/anson/Open-dLLM/tokenizers/qwen2.5-0.5b-instruct-tts
+  # You can add other inference-specific arguments here if needed, for example:
+  # seed: 42
+  # do_sample: true
+  # temperature: 0.7
+  # max_tokens: 512
